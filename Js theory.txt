@@ -1,0 +1,80 @@
+Section A – Core Concepts
+1. What is a 2D array in JavaScript? How can you create one?
+ans=the 2d  array is for  array like  hold other arrays inside like a table with rows and columns in one array inside the new array.
+
+
+2. How do you access elements in a 2D array?
+ans= the access the elements in 2d array to use two indexe like one for the row and one for the column that access 2d array.
+
+
+3. What are arrays of objects used for in JavaScript?
+ans=the array of object used the data such has  store a list of items, empolyee data, student data, 
+to each item has many propertie this for managing structured data like users.
+
+4. How can you find an object in an array based on a specific property value?
+ans= the find a object in a array so that case  can use the .find() method so easy to find the data.
+
+
+5. What is the difference between for...of and for...in loops?
+
+
+
+6. How can you add a new property to an existing object?
+ans= the add a new propertie in object so used the assign a new key to existing object.
+
+7. What does the map() function do in JavaScript?
+ans=the map() function in js can create a new array in function to every element can exist in array
+
+
+8. What is the purpose of the filter() function?
+ans=the purpose of the filter() function is the return a new array in one element that pass the new condition
+
+
+
+9. How is the reduce() method different from map() and filter()?
+ans=reduce is a combine all array values in a single result like a sum but  map and filterreturn only  arrays
+
+
+10. What is JSON and how is it related to JavaScript objects?
+ans=JSON is stand for javaScript object notation is the text format to storing and sharing data
+in js objects but is always written as a string
+
+
+
+Section B – Strings & Flags
+11. How do you find the length of a string in JavaScript?
+ans= in the js  find the length od a string so use the .length property so find the exats  length of a string
+
+
+12. What is the difference between slice(), substring(), and substr()?
+ans= the difference between slice is start to end make a extract part of a string,
+
+
+13. How can you convert a string to an array?
+ans=  the convert the string in so that use  .split() method to help to convert the string in array
+
+
+14. How do you check if a substring exists in a given string?
+
+
+
+15. What does toUpperCase() and toLowerCase() do?
+ans=the toUpperCase and toLowerCase  can change the case of letter in a string so toUpperCase it all make all string in uppercase and the toLowerCase the make string in  lowercase.
+
+
+16. Explain the concept of flags in problem-solving (e.g., using a variable to check if a condition is met).
+
+
+
+17. How can a flag variable help control loops or condition checks?
+
+
+
+18. What is template literal and how is it useful for string formatting?
+ans= the template literals use to  backticks and also allow embedding variables easily with ${}
+
+
+19. How can you remove whitespace from the beginning and end of a string?
+ans= the remove whitespace for the beginning and end of the string so you can use ,trim() method 
+
+20. Explain how to loop through an array of objects to display a particular property.
